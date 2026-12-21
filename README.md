@@ -1,19 +1,19 @@
-# reading-catalog
+# Каталог чтения
 
-Searchable reading list with local browser storage.
+Список книг с поиском и фильтрацией. Изменения хранятся в браузере, серверная база не нужна.
 
-## Run
+## Запуск
 
 ```sh
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-## Verify
+Откройте http://127.0.0.1:8000. Данные не синхронизируются между браузерами.
+
+## Проверка
 
 ```sh
 node --test logic.test.mjs
 ```
 
-Open http://127.0.0.1:8000. Search and filter the catalog; state is kept in this browser.
-
-AI assistance was used in preparing this repository.
+При подготовке проекта использовался ИИ.
